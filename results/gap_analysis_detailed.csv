@@ -1,0 +1,17 @@
+Company,Dimension,Target,Actual,Gap %,Status
+TCS,RE Energy,80%,79%,1.2,Aligned
+TCS,Scope 1+2,90% red.,84% red.,6.7,Aligned
+TCS,Water,50 Lpcd,52 Lpcd,-4.0,Aligned
+TCS,Waste,95% rec.,96.5%,-1.6,Aligned
+Infosys,RE Energy,100%,97%,3.0,Aligned
+Infosys,Scope 1+2,100% red.,100% red.,0.0,Aligned
+Infosys,Water,45 Lpcd,49 Lpcd,-8.9,Aligned
+Infosys,Waste,95% rec.,96%,-1.1,Aligned
+Wipro,RE Energy,100%,82%,18.0,Warning
+Wipro,Scope 1+2,59% red.,52% red.,11.9,Warning
+Wipro,Water,60 Lpcd,75.5 Lpcd,-25.8,Critical
+Wipro,Waste,90% rec.,91.2%,-1.3,Aligned
+HCL,RE Energy,80%,34.4%,57.0,Critical
+HCL,Scope 1+2,50% red.,46% red.,8.0,Aligned
+HCL,Water,55 Lpcd,62 Lpcd,-12.7,Warning
+HCL,Waste,90% rec.,92%,-2.2,Aligned

@@ -1,0 +1,5 @@
+Company,Total_Claims,Concrete_Claims,Aspirational_Claims,Claims_with_Metrics,Substantiation_Coverage_%,Avg_Concreteness,Total_Sentences,Total_Words
+TCS,40,11,4,31,77.5,0.557,636,15956
+Infosys,24,8,2,5,20.8,0.625,563,15376
+Wipro,59,12,1,10,16.9,0.586,682,16601
+HCL,4,3,0,4,100.0,0.875,192,4401
